@@ -58,7 +58,7 @@ Before you can make changes and test your development work, you need to make sur
 1. Finally, we need to tell Composer where to find the new branches before we can install and test them. Edit `composer.json` and overwrite its contents with this: 
 
    ```
-{
+   {
     "repositories": [
         {
             "type": "vcs",
@@ -70,7 +70,7 @@ Before you can make changes and test your development work, you need to make sur
         }
     ],
     "minimum-stability": "dev"
-}
+   }
    ```
 
 1. You can now install and test your code changes by installing the `feature/mynewbranch` branch of your local `joomlatools/com_helloworld` clone:
