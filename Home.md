@@ -76,7 +76,7 @@ Before you can make changes and test your development work, you need to make sur
 1. You can now install and test your code changes by installing the `feature/mynewbranch` branch of your local `joomlatools/com_helloworld` clone:
 
     ```
-    composer require joomlatools/com_helloworld:dev-feature/mynewbranch
+    composer require joomlatools/composer-helloworld:dev-feature/mynewbranch
     ```
 
     This will pull in your local branch of the sample extension `com_helloworld`, which in turn requires the `dev-feature/mynewbranch` branch of the Composer plugin.
